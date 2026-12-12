@@ -3626,6 +3626,32 @@
       "referral_count": 0,
       "referral_bonus": 0.0,
       "created_at": "2026-12-12T15:00:35"
+    },
+    "2067908906": {
+      "tg_id": 2067908906,
+      "username": null,
+      "phone_number": null,
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-12T18:12:07"
+    },
+    "7845351217": {
+      "tg_id": 7845351217,
+      "username": "Nfeechkin",
+      "phone_number": "77718591747",
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-12T22:03:49"
     }
   },
   "vip_codes": {
@@ -3725,11 +3751,11 @@
     }
   },
   "_meta": {
-    "total_users": 279,
+    "total_users": 281,
     "total_vip_users": 1,
     "total_keys": 1,
     "total_purchases": 1,
     "total_referrals": 3,
-    "last_saved": "2026-12-12T15:00:41.077601Z"
+    "last_saved": "2026-12-12T22:03:55.013349Z"
   }
 }
