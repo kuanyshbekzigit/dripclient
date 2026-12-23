@@ -3925,6 +3925,45 @@
       "referral_count": 0,
       "referral_bonus": 0.0,
       "created_at": "2026-12-21T08:03:20"
+    },
+    "8581079530": {
+      "tg_id": 8581079530,
+      "username": "xxx_kum",
+      "phone_number": null,
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-21T09:13:29"
+    },
+    "8849667493": {
+      "tg_id": 8849667493,
+      "username": null,
+      "phone_number": null,
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-22T20:12:54"
+    },
+    "7256389069": {
+      "tg_id": 7256389069,
+      "username": "obito_ejjje",
+      "phone_number": "996508144866",
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-23T10:15:45"
     }
   },
   "vip_codes": {
@@ -4024,11 +4063,11 @@
     }
   },
   "_meta": {
-    "total_users": 302,
+    "total_users": 305,
     "total_vip_users": 1,
     "total_keys": 1,
     "total_purchases": 1,
     "total_referrals": 3,
-    "last_saved": "2026-12-21T08:03:38.793124Z"
+    "last_saved": "2026-12-23T10:26:39.826770Z"
   }
 }
