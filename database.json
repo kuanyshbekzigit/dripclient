@@ -4068,6 +4068,19 @@
       "referral_count": 0,
       "referral_bonus": 0.0,
       "created_at": "2026-12-28T13:24:27"
+    },
+    "8341031252": {
+      "tg_id": 8341031252,
+      "username": "ARSREGH",
+      "phone_number": "77761512066",
+      "balance": 0.0,
+      "total_spent": 0.0,
+      "is_banned": false,
+      "is_vip": false,
+      "referred_by": null,
+      "referral_count": 0,
+      "referral_bonus": 0.0,
+      "created_at": "2026-12-31T12:59:35"
     }
   },
   "vip_codes": {
@@ -4167,11 +4180,11 @@
     }
   },
   "_meta": {
-    "total_users": 313,
+    "total_users": 314,
     "total_vip_users": 1,
     "total_keys": 1,
     "total_purchases": 1,
     "total_referrals": 3,
-    "last_saved": "2026-12-28T13:24:32.493325Z"
+    "last_saved": "2026-12-31T12:59:38.917847Z"
   }
 }
